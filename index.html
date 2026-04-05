@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <title>Portfolio Website</title>
+</head>
+
+<body>
+
+<header>
+   
+    <a href="#" class="logo">
+        <img src="logo.png" class="logo-img"> Feneti Tefera
+    </a>
+
+    <!-- Mobile toggle (JS controlled) -->
+    <div class="menu-toggle" id="menu-toggle">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <!-- Dark mode toggle -->
+    <button id="theme-toggle" class="theme-toggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <nav id="nav">
+       
+        <a href="#home" class="active"> Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="intro-wrap">
+    <div class="intro-left">
+        <div class="intro-image">
+            <img src="main.jpg" alt="Profile Image">
+        </div>
+    </div>
+
+    <div class="intro-right">
+        <section id="home" class="home section">
+            <div class="section-header home-header">
+               
+                <p class="home-intro">Hey I'm <span class="text-highlight">Feneti</span></p>
+                <h1>I'm a <span id="typing">
+                    <span class="word">Web Developer</span>
+                    <span class="word">Frontend Developer</span>
+                    <span class="word">Graphics Designer</span>
+                </span></h1>
+                <p class="section-subtitle">I create professional, modern websites with strong visuals and smooth interactions.</p>
+
+                <div class="hero-actions">
+                    <a href="#contact" class="btn">Hire Me</a>
+                    <a href="cv.pdf" download class="btn btn-secondary">Download CV</a>
+                    <a href="#about" class="btn btn-outline">About Me</a>
+                </div>
+
+                <div class="hero-social">
+                    <a href="https://github.com/teferafeneti1-coder"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </section>
+    </div>
+</div>
+
+<section id="about" class="about section">
+    <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2>Designing Is My Passion</h2>
+        <div class="section-line"></div>
+    </div>
+
+    <div class="about-grid">
+        <div class="about-content">
+            <p>
+                I am a dedicated frontend developer with a strong background in building user-friendly websites. I enjoy crafting interfaces that are visually attractive, accessible, and easy to navigate.
+            </p>
+            <p>
+                I studied Computer Science at Haramaya University and focus on clean code, responsive layouts, and fast web experiences. My work includes landing pages, portfolio sites, and branded web designs.
+            </p>
+            <p>
+                My goal is to grow as a developer while creating digital experiences that help businesses connect with their audience.
+            </p>
+
+            <ul class="about-list">
+                <li><strong>Education:</strong> Bachelor&apos;s Degree in Computer Science</li>
+                <li><strong>Background:</strong> Frontend development, UI design, responsive web apps</li>
+                <li><strong>Career Goal:</strong> Build polished digital products for real users</li>
+            </ul>
+        </div>
+
+        <div class="about-stats">
+            <div class="about-card">
+                <h3>02</h3>
+                <p>Years Experience</p>
+            </div>
+            <div class="about-card">
+                <h3>30+</h3>
+                <p>Web Pages Built</p>
+            </div>
+            <div class="about-card">
+                <h3>05</h3>
+                <p>Tools Mastered</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="skills section">
+    <div class="section-header">
+        <span class="section-tag">My Skills</span>
+        <h2>Skills Reflect Our Knowledge</h2>
+        <div class="section-line"></div>
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8">
+                <div class="skills-left">
+                    <p>
+                        I combine technical execution with a strong design approach to create websites that look polished and feel easy to use. These skills help me deliver consistent results for every project.
+                    </p>
+
+                    <div class="skill-feature">
+                        <h3>Technical Skills</h3>
+                        <p>HTML, CSS, JavaScript, Bootstrap, responsive design and modern web layouts,Graphics(AI),Networking</p>
+                    </div>
+
+                    <div class="skill-feature">
+                        <h3>Soft Skills</h3>
+                        <p>Communication, collaboration, problem solving, attention to detail, and continuous learning.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="skills-right">
+                     <div class="skill-item">
+                        <div class="skill-header">
+                            <i class="fab fa-bootstrap"></i>
+                            <span>Networking</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 50%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <i class="fab fa-js-square"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 25%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <i class="fab fa-bootstrap"></i>
+                            <span>Bootstrap</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <i class="fas fa-palette"></i>
+                            <span>UI Design</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 45%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 35%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact section">
+    <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2>Let&apos;s Build Something Together</h2>
+        <div class="section-line"></div>
+    </div>
+
+    <div class="contact-grid">
+        <div class="contact-card">
+            <h3>Contact Info</h3>
+            <p><i class="fas fa-envelope"></i> teferafeneti1@gmail.com</p>
+            <p><i class="fas fa-phone"></i> +251935971256</p>
+            <p><i class="fas fa-map-marker-alt"></i> Babile, Ethiopia</p>
+        </div>
+
+        <form class="contact-form">
+            <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name" required>
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required>
+            </div>
+            <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JS -->
+<script>
+/* Theme Toggle */
+const themeToggle = document.getElementById('theme-toggle');
+const body = document.body;
+
+themeToggle.addEventListener('click', () => {
+    body.classList.toggle('light-mode');
+    const icon = themeToggle.querySelector('i');
+    if (body.classList.contains('light-mode')) {
+        icon.className = 'fas fa-sun';
+    } else {
+        icon.className = 'fas fa-moon';
+    }
+});
+
+/* Mobile Menu Toggle */
+const toggle = document.getElementById("menu-toggle");
+const nav = document.getElementById("nav");
+
+toggle.onclick = () => {
+    nav.classList.toggle("active");
+    const icon = toggle.querySelector("i");
+    if (nav.classList.contains("active")) {
+        icon.className = "fas fa-times";
+    } else {
+        icon.className = "fas fa-bars";
+    }
+};
+
+/* Add close button only on mobile */
+if (window.innerWidth <= 995) {
+    const closeBtn = document.createElement('div');
+    closeBtn.className = 'close-btn';
+    closeBtn.id = 'close-btn';
+    closeBtn.innerHTML = '<i class="fas fa-times"></i>';
+    nav.insertBefore(closeBtn, nav.firstChild);
+
+    closeBtn.onclick = () => {
+        nav.classList.remove("active");
+        const icon = toggle.querySelector("i");
+        icon.className = "fas fa-bars";
+    };
+}
+
+/* Close menu when clicking nav links */
+nav.querySelectorAll("a").forEach(link => {
+    link.onclick = () => {
+        nav.classList.remove("active");
+        const icon = toggle.querySelector("i");
+        icon.className = "fas fa-bars";
+    };
+});
+
+/* Form Validation */
+const contactForm = document.querySelector('.contact-form');
+if (contactForm) {
+    contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const message = document.getElementById('message').value.trim();
+        
+        let isValid = true;
+        let errors = [];
+        
+        // Name validation
+        if (name.length < 2) {
+            isValid = false;
+            errors.push('Name must be at least 2 characters');
+        }
+        
+        // Email validation
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailRegex.test(email)) {
+            isValid = false;
+            errors.push('Please enter a valid email address');
+        }
+        
+        // Message validation
+        if (message.length < 10) {
+            isValid = false;
+            errors.push('Message must be at least 10 characters');
+        }
+        
+        if (isValid) {
+            alert('Thank you for your message! I will get back to you soon.');
+            contactForm.reset();
+        } else {
+            alert('Please fix the following errors:\n' + errors.join('\n'));
+        }
+    });
+}
+</script>
+</script>
+
+</body>
+</html>
